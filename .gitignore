@@ -1,0 +1,12 @@
+backend/.venv/
+frontend/.next/
+frontend/node_modules/
+downloads/*
+!downloads/.gitkeep
+*.pyc
+__pycache__/
+.env
+.env.local
+.tools/
+*.log
+*.tsbuildinfo
